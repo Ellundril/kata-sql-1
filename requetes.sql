@@ -38,3 +38,11 @@ FROM Film
 GROUP BY genre
 HAVING nb_films >=3
 ORDER BY nb_films DESC, genre;
+
+-- Exercice 8
+SELECT genre, count(titre) AS nb_films
+FROM Film
+WHERE annee >= 1990
+GROUP BY genre
+HAVING nb_films >=3
+ORDER BY nb_films DESC, genre;
