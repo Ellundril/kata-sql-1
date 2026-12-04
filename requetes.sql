@@ -14,3 +14,9 @@ ORDER BY capacite DESC;
 SELECT DISTINCT villeAr
 FROM Vol
 ORDER BY villeAr;
+
+-- Exercice 4
+SELECT nom, prenom
+FROM Artiste
+WHERE annee_naissance IS NULL
+ORDER BY nom;
