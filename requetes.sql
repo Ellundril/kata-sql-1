@@ -79,3 +79,11 @@ LEFT JOIN Vol v ON a.numAvion = v.numAvion
 WHERE a.numAvion <= 4
 GROUP BY a.nomAvion
 ORDER BY a.nomAvion;
+
+-- Exercice 13 
+SELECT a.nomAvion, a.loc, count(v.numvol) AS nb_vols
+FROM Avion a
+LEFT JOIN Vol v ON a.numAvion = v.numAvion
+WHERE a.capacite < 250
+GROUP BY a.nomAvion
+ORDER BY nb_vols;
