@@ -25,3 +25,9 @@ ORDER BY nom;
 SELECT count(titre) AS nb_films, MIN(annee) AS premier, MAX(annee) AS dernier
 FROM Film
 WHERE genre = 'Science-fiction';
+
+-- Exercice 6
+SELECT villeAr, count(numVol) AS nb_vols
+FROM Vol
+GROUP BY villeAr
+ORDER BY nb_vols DESC, villeAr;
