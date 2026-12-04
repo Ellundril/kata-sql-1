@@ -20,3 +20,8 @@ SELECT nom, prenom
 FROM Artiste
 WHERE annee_naissance IS NULL
 ORDER BY nom;
+
+-- Exercice 5
+SELECT count(titre) AS nb_films, MIN(annee) AS premier, MAX(annee) AS dernier
+FROM Film
+WHERE genre = 'Science-fiction';
