@@ -72,3 +72,10 @@ WHERE a.annee_naissance = 1943
 GROUP BY a.nom 
 ORDER BY nb_films DESC, a.nom;
 
+-- Exercice 12
+SELECT a.nomAvion, count(v.numvol) AS nb_vols
+FROM Avion a
+LEFT JOIN Vol v ON a.numAvion = v.numAvion
+WHERE a.numAvion <= 4
+GROUP BY a.nomAvion
+ORDER BY a.nomAvion;
