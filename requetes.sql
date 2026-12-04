@@ -63,3 +63,12 @@ WHERE f.annee BETWEEN 1990 AND 2000
 GROUP BY a.nom 
 HAVING nb_films >=2
 ORDER BY nb_films DESC, a.nom;
+
+--Exercice 11
+SELECT a.nom, a.prenom, count(f.titre) AS nb_films
+FROM Artiste a
+LEFT JOIN Film f ON a.id = f.id_realisateur
+WHERE a.annee_naissance = 1943
+GROUP BY a.nom 
+ORDER BY nb_films DESC, a.nom;
+
