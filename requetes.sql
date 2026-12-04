@@ -87,3 +87,11 @@ LEFT JOIN Vol v ON a.numAvion = v.numAvion
 WHERE a.capacite < 250
 GROUP BY a.nomAvion
 ORDER BY nb_vols;
+
+-- Exercice 14
+SELECT p.nomPil, count(v.numVol) AS nb_longs_vols, SUM(v.heureAr-v.heureDep) AS heures 
+FROM Pilote p
+JOIN Vol v ON v.numPil = p.numPil
+WHERE v.heureAr-v.heureDep >=3
+GROUP BY p.nomPil
+ORDER BY nb_longs_vols DESC, p.nomPil;
