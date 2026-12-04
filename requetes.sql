@@ -31,3 +31,10 @@ SELECT villeAr, count(numVol) AS nb_vols
 FROM Vol
 GROUP BY villeAr
 ORDER BY nb_vols DESC, villeAr;
+
+-- Exercice 7
+SELECT genre, count(titre) AS nb_films
+FROM Film
+GROUP BY genre
+HAVING nb_films >=3
+ORDER BY nb_films DESC, genre;
