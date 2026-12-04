@@ -55,3 +55,11 @@ JOIN Avion a ON a.numAvion = v.numAvion
 WHERE v.villeAr = 'Paris'
 ORDER BY villeDep DESC;
 
+-- Exercice 10
+SELECT a.nom, a.prenom, count(f.titre) AS nb_films
+FROM Artiste a
+JOIN Film f ON a.id = f.id_realisateur
+WHERE f.annee BETWEEN 1990 AND 2000
+GROUP BY a.nom 
+HAVING nb_films >=2
+ORDER BY nb_films DESC, a.nom;
