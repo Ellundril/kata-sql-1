@@ -95,3 +95,8 @@ JOIN Vol v ON v.numPil = p.numPil
 WHERE v.heureAr-v.heureDep >=3
 GROUP BY p.nomPil
 ORDER BY nb_longs_vols DESC, p.nomPil;
+
+-- Questions de recul
+-- 1. Je n'ai filtré 2 fois que dans le 8 mais je me suis peut-être trompée. Dans WHERE je filtre la colonne année alors que dans HAVING je filtre sur une agrégation (le nb de films)
+-- 2. Dans l'exercice 11 si je fais la même requête sans LEFT devant JOIN je n'obtiens que Jean-Jacques Annaud puisque les autres artistes n'ont pas de correspondance avec la table des films
+-- 3. Le nombre de vols du concorde passe à 1 car le count(*) (all) compte toutes les lignes même si le concorde n'a pas de vol.  
