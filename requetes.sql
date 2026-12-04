@@ -4,8 +4,13 @@ FROM Film
 WHERE genre = 'Western'
 ORDER BY annee;
 
--- Exercic e2
+-- Exercice 2
 SELECT nomAvion, capacite
 FROM Avion
 WHERE capacite >= 250
 ORDER BY capacite DESC;
+
+-- Exercice 3
+SELECT DISTINCT villeAr
+FROM Vol
+ORDER BY villeAr;
