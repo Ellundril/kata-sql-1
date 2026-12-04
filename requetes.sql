@@ -46,3 +46,12 @@ WHERE annee >= 1990
 GROUP BY genre
 HAVING nb_films >=3
 ORDER BY nb_films DESC, genre;
+
+-- Exercice 9
+SELECT v.villeDep, p.nomPil, a.nomAvion
+FROM Vol v
+JOIN Pilote p ON v.numPil = p.numPil
+JOIN Avion a ON a.numAvion = v.numAvion
+WHERE v.villeAr = 'Paris'
+ORDER BY villeDep DESC;
+
